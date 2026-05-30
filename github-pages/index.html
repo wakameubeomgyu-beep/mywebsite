@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>美容師向けLINE返信テンプレ集</title>
+  <link rel="stylesheet" href="line-reply-templates.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">LINE Reply Template</p>
+      <h1>美容師向け<br>LINE返信テンプレ集</h1>
+      <p class="lead">用途とトーンを選んで、必要な項目を入力するだけ。お客様へそのまま送れる文章を作成できます。</p>
+    </header>
+
+    <section class="panel" aria-label="返信テンプレ作成フォーム">
+      <div class="field">
+        <label for="purpose">用途</label>
+        <select id="purpose"></select>
+      </div>
+
+      <div class="field">
+        <span class="field__label">トーン</span>
+        <div class="tone-options" id="toneOptions">
+          <label><input type="radio" name="tone" value="polite" checked><span>丁寧</span></label>
+          <label><input type="radio" name="tone" value="soft"><span>やわらかめ</span></label>
+          <label><input type="radio" name="tone" value="casual"><span>少しカジュアル</span></label>
+        </div>
+      </div>
+
+      <div id="dynamicFields" class="dynamic-fields"></div>
+
+      <button class="primary-button" type="button" id="generateButton">文章を作成する</button>
+    </section>
+
+    <section class="panel result-panel" aria-label="生成されたLINE文章">
+      <div class="result-head">
+        <div>
+          <p class="eyebrow">Generated Message</p>
+          <h2>コピー用文章</h2>
+        </div>
+        <button class="copy-button" type="button" id="copyButton">コピー</button>
+      </div>
+      <textarea id="output" class="output" rows="12" readonly placeholder="ここにLINE返信文が表示されます。"></textarea>
+      <p id="copyStatus" class="copy-status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="line-reply-templates.js"></script>
+</body>
+</html>
